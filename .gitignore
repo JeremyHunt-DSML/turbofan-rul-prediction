@@ -1,0 +1,13 @@
+# Downloaded NASA data (the notebook fetches it on first run)
+data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS clutter
+.DS_Store
+Thumbs.db
