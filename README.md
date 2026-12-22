@@ -81,4 +81,4 @@ The first run downloads the three FD001 files from a public GitHub mirror into `
 
 ---
 
-*Part of my MS in Data Science & AI coursework. Built end-to-end in Python.*
+*Built end-to-end in Python.*
