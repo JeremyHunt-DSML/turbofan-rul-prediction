@@ -36,7 +36,7 @@ Three models, graded on 100 held-out test engines at NASA's exact cutoff points 
 
 The tuned Random Forest cut RMSE by 18% and MAE by 28% versus the baseline, landing within about 12 cycles of an engine's true remaining life on average.
 
-**The number that matters most is the NASA score.** It punishes late predictions (claiming an engine has more life than it does) far harder than early ones, because a late call means a failing engine stays on an airplane. That score dropped 37%, and dangerously optimistic predictions (overestimating by more than 15 cycles) fell from 30 engines to 19. The model didn't just get more accurate - it got safer.
+**The number that matters most is the NASA score.** It punishes late predictions (claiming an engine has more life than it does) far harder than early ones, because a late call means a failing engine stays on an airplane. That score dropped 37%, and dangerously optimistic predictions (overestimating by more than 15 cycles) fell from 30 engines to 19. **For the engines within 50 cycles of failure, they fell from 19 to 5** - and those are the ones you really don't want to be wrong about. The model didn't just get more accurate - it got safer.
 
 The sensors doing the talking (especially s_4 and s_11) were the same ones flagged back in the correlation analysis, so the exploratory work and the final model tell the same story.
 
