@@ -4,6 +4,8 @@
 
 ### Keeping Engines on the Wing with the NASA C-MAPSS Turbofan Dataset
 
+**Our tuned Random Forest cut dangerously late predictions from 30 engines to 19 out of 100. For the engines closest to failure, it cut them from 19 to 5.**
+
 Every jet engine is constantly streaming sensor data, and every airline maintenance planner is asking the same question: how many more good flights does this thing have before it needs to come off the wing? This project answers it. It takes an engine's sensor history and predicts its Remaining Useful Life (RUL) in operating cycles, so maintenance can be scheduled around actual wear instead of a blanket calendar.
 
 ---
